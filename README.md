@@ -416,3 +416,5 @@ curl http://localhost:8082/card/4123456789012345
 Notes:
 - PINs are hashed with SHA-256 before storage and compared via hash; plain-text PINs are never stored.
 - This is a minimal educational POC; production systems require robust security, authentication, HTTPS, logging controls, and more.
+#   B a n k i n g - s y s t e m - P O C  
+ 
